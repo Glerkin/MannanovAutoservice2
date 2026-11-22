@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37531.7 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MannanovAutoservice2", "MannanovAutoservice2\MannanovAutoservice2.csproj", "{841F24A7-ECA2-4486-8E4F-B4CB968D11BB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{841F24A7-ECA2-4486-8E4F-B4CB968D11BB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{841F24A7-ECA2-4486-8E4F-B4CB968D11BB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{841F24A7-ECA2-4486-8E4F-B4CB968D11BB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{841F24A7-ECA2-4486-8E4F-B4CB968D11BB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C2AE2C6A-537E-46C7-8564-91236B40F434}
+	EndGlobalSection
+EndGlobal
